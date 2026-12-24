@@ -11,7 +11,7 @@ import {
   skills,
   workExperience,
   projects,
-  activities,
+  interests,
 } from '../data/siteData';
 
 function Section({ id, title, children }) {
@@ -179,26 +179,32 @@ export default function Profile() {
         </Section>
 
         <Section id="fencing" title="Fencing">
-          <div className="card">
-            <p className="section-note">College (MIT varsity)</p>
-            <ul>
-              {highlights.fencing.college.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-            <p className="section-note">Pre-college</p>
-            <ul>
-              {highlights.fencing.precollege.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+          <div className="fencing-grid">
+            <div className="card">
+              <h3>College (MIT varsity)</h3>
+              <ul>
+                {highlights.fencing.college.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="card">
+              <h3>Pre-college</h3>
+              <ul>
+                {highlights.fencing.precollege.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
           </div>
         </Section>
 
-        <Section id="activities" title="Activities">
-          {activities.mit.map((item, i) => (
-            <EntryCard key={item.title} item={item} index={i} />
-          ))}
+        <Section id="interests" title="Outside the Lab">
+          <div className="card">
+            <p>{interests.leadership}</p>
+            <h4 className="subsection-title">Interests</h4>
+            <p className="coursework">{interests.hobbies.join(' · ')}</p>
+          </div>
         </Section>
       </div>
     </div>

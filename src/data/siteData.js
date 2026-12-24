@@ -69,16 +69,17 @@ export const highlights = {
     'MIT Burchard Scholar, 2026',
     'MIT Pokerbots Tournament — Most Improved Award ($750), 2026',
     'MIT 6.1040 web.lab Hackathon — 4th place among 372 teams ($1,500), 2025',
-    'Regeneron Science Talent Search Scholar — top 300 nationally, 2023',
+    'Regeneron Science Talent Search Scholar ($5,000) — top 300 nationally, 2023',
     'Junior Science and Humanities Symposium Semi-Finalist, 2023',
   ],
   fencing: {
     college: [
-      'NCAA Division III Northeast All-Conference (Women\'s Épée)',
+      'MIT varsity starter (one of three starters) in women\'s épée',
+      'NCAA Division III Northeast All-Conference (Women\'s Épée) — one of three women selected',
       'USFCA All-Academic Honors',
     ],
     precollege: [
-      'USA Fencing "A" rating in women\'s épée — the highest national competitive rating; 8 years at New York Fencing Academy',
+      'USA Fencing "A" rating in women\'s épée — the highest national competitive rating; 8 years of competitive experience',
       'Ranked 12th nationally on the Cadet Women\'s Épée (U17) rolling points list; Cadet World Cup qualifier (~12–15 U.S. spots)',
       'Ranked top 50 nationally on the Junior Women\'s Épée (U20) rolling points list',
       'National circuit (North American Cups, Junior Olympics, Summer Nationals): 2× top 8, 3× top 16, 2× top 32 in Cadet/Junior Women\'s Épée',
@@ -229,15 +230,8 @@ export const skills = [
   },
 ];
 
-export const activities = {
-  mit: [
-    {
-      title: 'Executive Editor',
-      org: 'MIT Science Policy Review',
-      dates: 'September 2023 – Present',
-      bullets: [
-        'Manage editorial teams through the full publication cycle, from pitch and drafting through peer review, revision, and final release.',
-      ],
-    },
-  ],
+export const interests = {
+  leadership:
+    'Executive Editor, MIT Science Policy Review (September 2023 – Present)',
+  hobbies: ['Badminton', 'Hiking', 'Arts and crafts', 'Exploring new places'],
 };
