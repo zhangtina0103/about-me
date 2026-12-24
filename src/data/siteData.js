@@ -46,16 +46,16 @@ export const education = {
     honors: [
       'Eta Kappa Nu (HKN) Honor Society, 2026',
       'MIT Social and Ethical Responsibility of Computing (SERC) Fellow, 2026',
-      'Burchard Scholar, 2026',
+      'MIT Burchard Scholar, 2026',
       'Regeneron Science Talent Search Scholar, 2023',
     ],
     coursework:
-      'Deep Learning, Natural Language Processing, Inference and Representation in AI, Machine Learning, TinyML and Efficient Computing, Computational Systems Biology, Robotics: Science and Systems, Computation Structures, C and Assembly, Statistics, Probability, Optimization, Algorithms, Discrete Mathematics',
+      'Deep Learning, Natural Language Processing, Inference and Representation in AI, Machine Learning, TinyML and Efficient Computing, Computational Systems Biology, Computational Thinking & Data Science, Robotics: Science and Systems, Computation Structures, C and Assembly, Statistics, Probability, Optimization Methods, Numerical Methods, Algorithms, Discrete Mathematics',
     teaching: [
       '6.S095 Probability Problem Solving — Instructor · January – February 2026',
       '6.3700 Probability & Statistics — Teaching Assistant · September – December 2026',
       '6.C01 Modeling with Machine Learning — Lab Assistant · February – May 2026',
-      '6.C06 Linear Algebra & Optimization — Grader · September – December 2025, September – December 2026',
+      '6.C06 Linear Algebra & Optimization — Grader · September – December 2025, 2026',
       '7.01x Introductory Biology — Tutor · September – December 2023',
     ],
   },
@@ -69,13 +69,10 @@ export const education = {
 
 export const highlights = {
   awards: [
-    'MIT Pokerbots — Most Improved Award ($750) · January – February 2026',
-    'MIT 6.1040 web.lab — 4th place among 372 teams ($1,500) · January – February 2025',
+    'MIT Pokerbots Tournament — Most Improved Award ($750) · January – February 2026',
+    'MIT 6.1040 web.lab Hackathon — 4th place among 372 teams ($1,500) · January – February 2025',
     'Regeneron Science Talent Search Scholar (2023) — top 300 nationally',
     'Junior Science and Humanities Symposium Semi-Finalist (2023)',
-    'Published book "Seesaw" — United Culture Press (2022)',
-    'Le Grand Concours (French National Exam) — Gold Medal (2019), Silver Medal (2020)',
-    'Japanese National Exam Level 3 — Honorable Mention (2022)',
   ],
   fencing: {
     college: [
@@ -181,10 +178,18 @@ export const projects = [
   {
     title: 'Poker Bot',
     tech: 'Python · C++',
-    award: 'MIT Pokerbots — Most Improved Award ($750) · January – February 2026',
+    award: 'MIT Pokerbots Tournament — Most Improved Award ($750) · January – February 2026',
     description:
       'GTO-inspired poker bot with Monte Carlo equity estimation under imperfect information.',
     repo: 'https://github.com/zhangtina0103/mit-poker-bots',
+  },
+  {
+    title: 'BattleLingo — Foreign Language Learning Game',
+    tech: 'MongoDB · Express · React · Node.js · Socket.io',
+    award: 'MIT 6.1040 web.lab Hackathon — 4th place among 372 teams ($1,500) · January – February 2025',
+    description:
+      'Full-stack real-time multiplayer language-learning game for MIT 6.1040 web.lab.',
+    repo: 'https://github.com/zhangtina0103/battleLingo',
   },
   {
     title: 'Antibody Fitness Prediction',
@@ -213,14 +218,6 @@ export const projects = [
     description:
       'Implemented DDP from scratch with custom AllReduce via NCCL; trained a CNN across two L40S GPUs with DistributedSampler.',
     repo: 'https://github.com/zhangtina0103/mnist-ddp',
-  },
-  {
-    title: 'BattleLingo — Foreign Language Learning Game',
-    tech: 'MongoDB · Express · React · Node.js · Socket.io',
-    award: 'MIT 6.1040 web.lab — 4th place among 372 teams ($1,500) · January – February 2025',
-    description:
-      'Full-stack real-time multiplayer language-learning game for MIT 6.1040 web.lab.',
-    repo: 'https://github.com/zhangtina0103/battleLingo',
   },
 ];
 
