@@ -19,12 +19,13 @@ export const profile = {
 export const sectionLinks = [
   { id: 'about', label: 'About' },
   { id: 'education', label: 'Education' },
+  { id: 'highlights', label: 'Awards & Honors' },
   { id: 'work', label: 'Work' },
   { id: 'research', label: 'Research' },
   { id: 'publications', label: 'Publications' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
-  { id: 'highlights', label: 'Awards & Honors' },
+  { id: 'fencing', label: 'Fencing' },
 ];
 
 export const education = {
@@ -97,7 +98,7 @@ export const publications = [
   {
     title:
       'Effects of Engagement with Different Authentic Audiovisual Stimuli on the Listening Proficiency of Higher-level and General Second Language (L2) Learners',
-    authors: 'T.T. Zhang',
+    authors: 'K. Zhang',
     venue: 'Scholarly Review Journal',
     year: '2023',
     url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oX4ZQIQAAAAJ&citation_for_view=oX4ZQIQAAAAJ:u5HHmVD_uO8C',
@@ -172,22 +173,6 @@ export const workExperience = [
 
 export const projects = [
   {
-    title: 'Poker Bot',
-    tech: 'Python · C++',
-    award: 'MIT Pokerbots Tournament — Most Improved Award ($750) · January – February 2026',
-    description:
-      'GTO-inspired poker bot with Monte Carlo equity estimation under imperfect information.',
-    repo: 'https://github.com/zhangtina0103/mit-poker-bots',
-  },
-  {
-    title: 'BattleLingo — Foreign Language Learning Game',
-    tech: 'MongoDB · Express · React · Node.js · Socket.io',
-    award: 'MIT 6.1040 web.lab Hackathon — 4th place among 372 teams ($1,500) · January – February 2025',
-    description:
-      'Full-stack real-time multiplayer language-learning game for MIT 6.1040 web.lab.',
-    repo: 'https://github.com/zhangtina0103/battleLingo',
-  },
-  {
     title: 'Antibody Fitness Prediction',
     tech: 'Python · PyTorch · ESM-2 · RFdiffusion · Chai-1',
     description:
@@ -241,10 +226,6 @@ export const skills = [
       'NCCL, Prometheus, Grafana, py-spy',
       'AWS CDK/EKS, CloudFormation',
     ],
-  },
-  {
-    category: 'Languages',
-    items: ['English (native)', 'Mandarin (fluent)', 'French (proficient)', 'Japanese (intermediate)'],
   },
 ];
 

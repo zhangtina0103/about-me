@@ -9,7 +9,9 @@ function scrollToSection(id) {
 }
 
 const navLinks = sectionLinks.filter((s) =>
-  ['education', 'work', 'research', 'publications', 'skills', 'projects'].includes(s.id),
+  ['education', 'highlights', 'work', 'research', 'publications', 'skills', 'projects'].includes(
+    s.id,
+  ),
 );
 
 export default function Nav() {

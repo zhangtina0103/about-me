@@ -127,6 +127,16 @@ export default function Profile() {
           </div>
         </Section>
 
+        <Section id="highlights" title="Awards & Honors">
+          <div className="card">
+            <ul>
+              {highlights.awards.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        </Section>
+
         <Section id="work" title="Work Experience">
           {workExperience.map((item, i) => (
             <EntryCard key={`${item.org}-${item.dates}`} item={item} index={i} />
@@ -168,14 +178,8 @@ export default function Profile() {
           ))}
         </Section>
 
-        <Section id="highlights" title="Awards & Honors">
+        <Section id="fencing" title="Fencing">
           <div className="card">
-            <ul>
-              {highlights.awards.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-            <h4 className="subsection-title">Fencing</h4>
             <p className="section-note">College (MIT varsity)</p>
             <ul>
               {highlights.fencing.college.map((item) => (
