@@ -80,7 +80,7 @@ export const highlights = {
     precollege: [
       'USA Fencing "A" rating in women\'s épée — the highest national competitive rating; 8 years at New York Fencing Academy',
       'Ranked 12th nationally on the Cadet Women\'s Épée (U17) rolling points list; Cadet World Cup qualifier (~12–15 U.S. spots)',
-      'Ranked 51st nationally on the Junior Women\'s Épée (U20) rolling points list',
+      'Ranked top 50 nationally on the Junior Women\'s Épée (U20) rolling points list',
       'National circuit (North American Cups, Junior Olympics, Summer Nationals): 2× top 8, 3× top 16, 2× top 32 in Cadet/Junior Women\'s Épée',
     ],
   },
