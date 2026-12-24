@@ -104,12 +104,6 @@ export default function Profile() {
                 )}
               </div>
             ))}
-            <h4 className="subsection-title">Honors</h4>
-            <ul>
-              {mit.honors.map((h) => (
-                <li key={h}>{h}</li>
-              ))}
-            </ul>
             <h4 className="subsection-title">Relevant Coursework</h4>
             <p className="coursework">{mit.coursework}</p>
             <h4 className="subsection-title">Teaching & Mentoring</h4>
@@ -174,9 +168,8 @@ export default function Profile() {
           ))}
         </Section>
 
-        <Section id="highlights" title="Awards & Highlights">
+        <Section id="highlights" title="Awards & Honors">
           <div className="card">
-            <h4 className="subsection-title">Honors</h4>
             <ul>
               {highlights.awards.map((item) => (
                 <li key={item}>{item}</li>

@@ -24,7 +24,7 @@ export const sectionLinks = [
   { id: 'publications', label: 'Publications' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
-  { id: 'highlights', label: 'Awards' },
+  { id: 'highlights', label: 'Awards & Honors' },
 ];
 
 export const education = {
@@ -42,12 +42,6 @@ export const education = {
         dates: '2023 – 2027',
         details: ['GPA: 4.9 / 5.0', 'Concentration in French'],
       },
-    ],
-    honors: [
-      'Eta Kappa Nu (HKN) Honor Society, 2026',
-      'MIT Social and Ethical Responsibility of Computing (SERC) Fellow, 2026',
-      'MIT Burchard Scholar, 2026',
-      'Regeneron Science Talent Search Scholar, 2023',
     ],
     coursework:
       'Deep Learning, Natural Language Processing, Inference and Representation in AI, Machine Learning, TinyML and Efficient Computing, Computational Systems Biology, Computational Thinking & Data Science, Robotics: Science and Systems, Computation Structures, C and Assembly, Statistics, Probability, Optimization Methods, Numerical Methods, Algorithms, Discrete Mathematics',
@@ -69,6 +63,9 @@ export const education = {
 
 export const highlights = {
   awards: [
+    'MIT Social and Ethical Responsibility of Computing (SERC) Fellow, 2026',
+    'Eta Kappa Nu (HKN) Honor Society, 2026',
+    'MIT Burchard Scholar, 2026',
     'MIT Pokerbots Tournament — Most Improved Award ($750) · January – February 2026',
     'MIT 6.1040 web.lab Hackathon — 4th place among 372 teams ($1,500) · January – February 2025',
     'Regeneron Science Talent Search Scholar (2023) — top 300 nationally',
@@ -80,11 +77,10 @@ export const highlights = {
       'USFCA All-Academic Honors',
     ],
     precollege: [
-      'National "A" rated épée fencer (New York Fencing Academy); 8 years competitive experience',
-      '12th on Cadet Women\'s Épée (U17) national rolling points list; Cadet World Cup qualifier',
-      '51st on Junior Women\'s Épée (U20) national rolling points list',
-      'National circuit (NACs, Junior Olympics, Nationals): 2× top 8, 3× top 16, 2× top 32 in Cadet/Junior Women\'s Épée',
-      'Regional circuit (RJCC/ROC): 27 total podium finishes — 2× gold, 4× silver, 9× bronze, 12× top 8',
+      'USA Fencing "A" rating in women\'s épée — the highest national competitive rating; 8 years at New York Fencing Academy',
+      'Ranked 12th nationally on the Cadet Women\'s Épée (U17) rolling points list; Cadet World Cup qualifier (~12–15 U.S. spots)',
+      'Ranked 51st nationally on the Junior Women\'s Épée (U20) rolling points list',
+      'National circuit (North American Cups, Junior Olympics, Summer Nationals): 2× top 8, 3× top 16, 2× top 32 in Cadet/Junior Women\'s Épée',
     ],
   },
 };
