@@ -148,7 +148,7 @@ export const workExperience = [
     bullets: [],
   },
   {
-    title: 'Incoming Agent Infrastructure Systems Intern',
+    title: 'Agent Infrastructure Systems Intern',
     org: 'Together AI',
     dates: 'January – April 2027',
     bullets: [],
@@ -180,18 +180,11 @@ export const projects = [
     repo: 'https://github.com/zhangtina0103/antibody-diffusion',
   },
   {
-    title: 'GPU Kernel Optimization',
-    tech: 'CUDA · Triton',
+    title: 'Sparse Inference for SDXL (SIGE)',
+    tech: 'Python · PyTorch · CUDA · Diffusers',
     description:
-      'Implemented CUDA/Triton matmul and FlashAttention kernels from scratch; 1355 GFLOPS Triton vs 480 GFLOPS tiled CUDA on T4 FP32.',
-    repo: 'https://github.com/zhangtina0103/kernel-optimization',
-  },
-  {
-    title: 'ML Inference Engine',
-    tech: 'vLLM · FastAPI · Python',
-    description:
-      'Served DPO fine-tuned LLaMA 3.1 8B via vLLM and FastAPI on L40S (42 tok/s); PagedKV cache and continuous batching with Prometheus monitoring.',
-    repo: 'https://github.com/zhangtina0103/inference-server',
+      'Ported SIGE sparse computation to Stable Diffusion XL for SDEdit-style image editing; compared dense vs sparse latency and quality across edit-size and tile-size ablations on A100/H200.',
+    repo: 'https://github.com/zhangtina0103/sdxl_sige',
   },
   {
     title: 'Distributed Training',
