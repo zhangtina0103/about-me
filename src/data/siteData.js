@@ -67,10 +67,10 @@ export const highlights = {
     'MIT Social and Ethical Responsibility of Computing (SERC) Fellow, 2026',
     'Eta Kappa Nu (HKN) Honor Society, 2026',
     'MIT Burchard Scholar, 2026',
-    'MIT Pokerbots Tournament — Most Improved Award ($750) · January – February 2026',
-    'MIT 6.1040 web.lab Hackathon — 4th place among 372 teams ($1,500) · January – February 2025',
-    'Regeneron Science Talent Search Scholar (2023) — top 300 nationally',
-    'Junior Science and Humanities Symposium Semi-Finalist (2023)',
+    'MIT Pokerbots Tournament — Most Improved Award ($750), 2026',
+    'MIT 6.1040 web.lab Hackathon — 4th place among 372 teams ($1,500), 2025',
+    'Regeneron Science Talent Search Scholar — top 300 nationally, 2023',
+    'Junior Science and Humanities Symposium Semi-Finalist, 2023',
   ],
   fencing: {
     college: [
