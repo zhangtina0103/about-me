@@ -26,6 +26,7 @@ export const sectionLinks = [
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Selected Projects' },
   { id: 'fencing', label: 'Fencing' },
+  { id: 'interests', label: 'Outside the Lab' },
 ];
 
 export const education = {
