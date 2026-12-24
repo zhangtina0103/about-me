@@ -24,7 +24,7 @@ export const sectionLinks = [
   { id: 'research', label: 'Research' },
   { id: 'publications', label: 'Publications' },
   { id: 'skills', label: 'Skills' },
-  { id: 'projects', label: 'Projects' },
+  { id: 'projects', label: 'Selected Projects' },
   { id: 'fencing', label: 'Fencing' },
 ];
 
@@ -178,6 +178,13 @@ export const projects = [
     description:
       'Fine-tuned ESM-2 on FLAb antibody fitness benchmarks (Spearman up to 0.809) and ranked RFdiffusion-generated candidates, validating top designs with Chai-1.',
     repo: 'https://github.com/zhangtina0103/antibody-diffusion',
+  },
+  {
+    title: 'CoDeR-RL — Reward-Shaped RL for LLM Reasoning',
+    tech: 'Python · PyTorch · Qwen2.5 · RL',
+    description:
+      'Reward-shaping framework (cosine, delta, and clip regularization) for reinforcement learning on LLMs; improves reasoning quality and stability on Qwen2.5-3B beyond binary Tool-N1-style rewards.',
+    repo: 'https://github.com/zhangtina0103/CoDeR-RL',
   },
   {
     title: 'Sparse Inference for SDXL (SIGE)',

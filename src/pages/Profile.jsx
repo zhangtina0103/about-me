@@ -172,7 +172,7 @@ export default function Profile() {
           </div>
         </Section>
 
-        <Section id="projects" title="Projects">
+        <Section id="projects" title="Selected Projects">
           {projects.map((project, i) => (
             <EntryCard key={project.title} item={project} index={i} />
           ))}
