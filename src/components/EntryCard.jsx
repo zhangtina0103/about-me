@@ -16,7 +16,7 @@ export default function EntryCard({ item, index = 0 }) {
         )}
       </header>
       {item.details && <p>{item.details}</p>}
-      {item.bullets && (
+      {item.bullets?.length > 0 && (
         <ul>
           {item.bullets.map((bullet) => (
             <li key={bullet}>{bullet}</li>

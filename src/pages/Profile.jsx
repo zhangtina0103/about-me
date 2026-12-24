@@ -72,6 +72,9 @@ export default function Profile() {
                 <a href={profile.github} className="social-link" target="_blank" rel="noreferrer">
                   GitHub
                 </a>
+                <a href={profile.huggingface} className="social-link" target="_blank" rel="noreferrer">
+                  Hugging Face
+                </a>
                 <a href={profile.scholar} className="social-link" target="_blank" rel="noreferrer">
                   Google Scholar
                 </a>
@@ -86,9 +89,6 @@ export default function Profile() {
         <Section id="education" title="Education">
           <div className="edu-block card">
             <h3>{mit.school}</h3>
-            <p className="subtitle">
-              {mit.location} · {mit.dates}
-            </p>
             {mit.degrees.map((deg) => (
               <div key={deg.title} className="resume-item">
                 <p>
